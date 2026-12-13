@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "remote-control",
+  "version": "1.0.0",
+  "name": "Remote Control",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.sixbell.remote.RemoteControl"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
